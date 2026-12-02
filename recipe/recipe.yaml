@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 2026.10.1
+  version: "2026.12.1"
 
 package:
   name: scikit-hep
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/scikit-hep/scikit_hep-${{ version }}.tar.gz
-  sha256: e3551ff64b038b67f5d93879066f5a0ad9871d3ab11ec0115ec4d8f79a0584ee
+  sha256: 9792f03cde130f667b7103d6dd2f618bc283bfed02b7725325390fcf35a3ace7
 
 build:
   number: 0
