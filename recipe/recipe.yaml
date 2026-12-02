@@ -8,7 +8,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/s/scikit-hep/scikit_hep-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/s/scikit-hep/scikit_hep-${{ version }}.tar.gz
   sha256: 9792f03cde130f667b7103d6dd2f618bc283bfed02b7725325390fcf35a3ace7
 
 build:
