@@ -192,5 +192,6 @@ Feedstock Maintainers
 * [@chrisburr](https://github.com/chrisburr/)
 * [@eduardo-rodrigues](https://github.com/eduardo-rodrigues/)
 * [@henryiii](https://github.com/henryiii/)
+* [@kratsg](https://github.com/kratsg/)
 * [@matthewfeickert](https://github.com/matthewfeickert/)
 
